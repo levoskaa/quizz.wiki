@@ -1,5 +1,3 @@
-### ApiGateway: [http](http://localhost:32000/swagger/index.html) | [https](https://localhost:32001/swagger/index.html)
-
 ### Game: [http](http://localhost:32002/swagger/index.html) | [https](https://localhost:32003/swagger/index.html)
 
 ### Questions: [http](http://localhost:32004/swagger/index.html) | [https](https://localhost:32005/swagger/index.html)
